@@ -2,22 +2,22 @@
 $ whoami
 ```
 
-<h1 align="center">Hi there, I'm <a href="https://pulkit-mundra-portfolio.vercel.app">Pulkit Mundra</a> 👋</h1>
+<h1 align="center">Hi there, I'm <a href="https://pulkitmundra.com">Pulkit Mundra</a> 👋</h1>
 
 <p align="center">
-  <a href="https://pulkit-mundra-portfolio.vercel.app">
+  <a href="https://pulkitmundra.com">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Senior+Software+%26+Backend+Engineer+%F0%9F%9A%80;Agentic+AI+%7C+MCP+Servers+%7C+RAG+%26+LLM+Pipelines+%F0%9F%A4%96;Python+%7C+Django+%7C+Flask+%7C+FastAPI+%7C+PostgreSQL+%F0%9F%90%8D;Fintech+Architecture+%26+Linux+Desktop+Tooling+%F0%9F%90%A7" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://pulkit-mundra-portfolio.vercel.app">Portfolio</a> -
-  <a href="https://pulkit-mundra-portfolio.vercel.app/Pulkit-Mundra-Resume-Sr-Software-Dev.pdf">Resume (PDF)</a> -
+  <a href="https://pulkitmundra.com">Portfolio</a> -
+  <a href="https://pulkitmundra.com/Pulkit-Mundra-Resume-Sr-Software-Dev.pdf">Resume (PDF)</a> -
   <a href="https://www.linkedin.com/in/pulkit-mundra/">LinkedIn</a> -
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects">Projects</a> -
-  <a href="https://pulkit-mundra-portfolio.vercel.app/engineering">Engineering</a> -
-  <a href="https://pulkit-mundra-portfolio.vercel.app/#lab">Interactive Lab</a> -
-  <a href="https://pulkit-mundra-portfolio.vercel.app/#services">Services</a> -
+  <a href="https://pulkitmundra.com/projects">Projects</a> -
+  <a href="https://pulkitmundra.com/engineering">Engineering</a> -
+  <a href="https://pulkitmundra.com/#lab">Interactive Lab</a> -
+  <a href="https://pulkitmundra.com/#services">Services</a> -
   <a href="mailto:pmundra8@gmail.com?subject=Hiring%20inquiry%20-%20Pulkit%20Mundra">Hire Me</a> -
   <a href="https://buymeacoffee.com/pulkitmundra">☕ Buy Me a Coffee</a>
 </p>
@@ -35,7 +35,7 @@ $ whoami
 ✨ **Senior Software Developer (SDE-3)** with **6+ years in Python**, specializing in **Django/Flask, Agentic AI, and Fintech Backends**.<br>
 🤖 Collaborated on **Frontier AI Lab Engagements** at **Turing** (**75+ stateful tool-use & MCP simulations**, `60->18` `@tool_spec` consolidation, **Google ADK** plugins, and codebase reasoning).<br>
 🚀 I design robust **APIs, SDKs, and AI workflow automations** that scale - from **fintech payment platforms ([Sila Money](https://www.silamoney.com/), Plaid, Dwolla, ACH)** and **AI home-care operations ([CareBravo](https://carebravo.com/))** to **LLM/RAG and agentic systems**.<br>
-⚡ Explore my [**Portfolio**](https://pulkit-mundra-portfolio.vercel.app), read my [**Engineering Deep Dives**](https://pulkit-mundra-portfolio.vercel.app/engineering), or check out my [**Projects & Case Studies**](https://pulkit-mundra-portfolio.vercel.app/projects).<br>
+⚡ Explore my [**Portfolio**](https://pulkitmundra.com), read my [**Engineering Deep Dives**](https://pulkitmundra.com/engineering), or check out my [**Projects & Case Studies**](https://pulkitmundra.com/projects).<br>
 📫 Reach me at: [**pmundra8@gmail.com**](mailto:pmundra8@gmail.com) | [**LinkedIn**](https://www.linkedin.com/in/pulkit-mundra/) | [**WhatsApp**](https://wa.me/918769774277)<br>
 💬 Ask me about **Python, Django, Flask, FastAPI, Agentic AI, MCP Servers, Google ADK, LLMs/RAG, Fintech Payment Integrations, and AWS**.<br>
 
@@ -104,31 +104,31 @@ $ whoami
 - 🎬 [**Crunchyroll Ubuntu Desktop - Mouse, Trackpad & Smart Auto-PiP Edition (`crunchyroll-ubuntu-desktop`)**](https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop)
   <a href="https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop"><img src="https://img.shields.io/github/stars/pulkitmundra/crunchyroll-ubuntu-desktop?style=flat&color=F47521&label=Stars&cacheSeconds=3600" alt="Stars" /></a>
   <a href="https://snapcraft.io/crunchyroll-ubuntu-desktop"><img src="https://img.shields.io/github/v/release/pulkitmundra/crunchyroll-ubuntu-desktop?style=flat&logo=snapcraft&logoColor=white&label=Snap_Store&color=82BEA0&cacheSeconds=3600" alt="Snap Store Release" /></a>
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects/crunchyroll-ubuntu-desktop"><img src="https://img.shields.io/badge/Case%20Study-Portfolio-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study" /></a>
+  <a href="https://pulkitmundra.com/projects/crunchyroll-ubuntu-desktop"><img src="https://img.shields.io/badge/Case%20Study-Portfolio-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study" /></a>
   <img src="https://img.shields.io/badge/Widevine%20DRM-1080p%20Playback-2563EB?style=flat" alt="Widevine DRM" />
   <img src="https://img.shields.io/badge/Ubuntu-X11%20%2F%20Wayland-E95420?style=flat&logo=ubuntu&logoColor=white" alt="Ubuntu" /><br>
-  *Enhanced Linux desktop & HTPC client for Crunchyroll on Ubuntu, Debian, Fedora, Arch Linux & Steam Deck, built via AI-assisted desktop engineering on Castlabs Widevine DRM.* - [**Snap Store ->**](https://snapcraft.io/crunchyroll-ubuntu-desktop) | [**Case Study ->**](https://pulkit-mundra-portfolio.vercel.app/projects/crunchyroll-ubuntu-desktop) | [**Wayland Deep Dive ->**](https://pulkit-mundra-portfolio.vercel.app/engineering/wayland-fullscreen-black-curtain-translucent-linux-player)
+  *Enhanced Linux desktop & HTPC client for Crunchyroll on Ubuntu, Debian, Fedora, Arch Linux & Steam Deck, built via AI-assisted desktop engineering on Castlabs Widevine DRM.* - [**Snap Store ->**](https://snapcraft.io/crunchyroll-ubuntu-desktop) | [**Case Study ->**](https://pulkitmundra.com/projects/crunchyroll-ubuntu-desktop) | [**Wayland Deep Dive ->**](https://pulkitmundra.com/engineering/wayland-fullscreen-black-curtain-translucent-linux-player)
   - **Smart Auto-PiP (`F9` / `F10`) & See-Through Player Translucency (`20%` - `100%`)**: Watch anime in a see-through window over your code editor or browser (with GNOME Wayland fullscreen bypass), or automatically shrink into a pinned `560x315` floating mini-player when switching focus (`Alt + Tab`).
   - **Player, Discovery & Self-Healing Audio (`v2.4.0`)**: Long-Pause & Sleep/Wake PipeWire audio self-healing, universal Star Ratings + `Sub`/`Dub`/`Ongoing` badges & Movie playback across all tabs, Standing Vertical Volume & Translucency Sliders, In-Player Video Quality Selector (`Q`) with live `Auto 1080p` badge, Sleep Timer (`T`), Chapter Markers, GNOME MPRIS media keys, and HUD-free frame capture (`Ctrl+Shift+S`).
 
 - 🎧 [**Samsung Galaxy Buds - Ubuntu & Android Seamless Switcher (`galaxy-buds-ubuntu`)**](https://github.com/pulkitmundra/galaxy-buds-ubuntu)
   <a href="https://github.com/pulkitmundra/galaxy-buds-ubuntu"><img src="https://img.shields.io/github/stars/pulkitmundra/galaxy-buds-ubuntu?style=flat&color=38BDF8&label=Stars&cacheSeconds=3600" alt="Stars" /></a>
   <a href="https://extensions.gnome.org/extension/11611/samsung-galaxy-buds-quick-settings-switcher/"><img src="https://img.shields.io/github/v/release/pulkitmundra/galaxy-buds-ubuntu?style=flat&logo=gnome&logoColor=white&label=GNOME_Extensions&color=4A86CF&cacheSeconds=3600" alt="GNOME Extensions Store" /></a>
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher"><img src="https://img.shields.io/badge/Case%20Study-Portfolio-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study" /></a>
+  <a href="https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher"><img src="https://img.shields.io/badge/Case%20Study-Portfolio-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study" /></a>
   <img src="https://img.shields.io/badge/Models-All%20Galaxy%20Buds-1428A0?style=flat&logo=samsung&logoColor=white" alt="All Samsung Galaxy Buds" />
   <img src="https://img.shields.io/badge/GNOME%20Shell-45--48-4A86CF?style=flat&logo=gnome&logoColor=white" alt="GNOME Shell" />
   <img src="https://img.shields.io/badge/BlueZ%20D--Bus-PipeWire-0082FC?style=flat&logo=bluetooth&logoColor=white" alt="BlueZ PipeWire" /><br>
-  *Universal **GNOME Quick Settings** extension, GTK4/Libadwaita setup GUI & Bash CLI Bluetooth multipoint switcher published on the official **GNOME Extensions Store** for all Samsung Galaxy Buds (`Buds3 Pro`, `Buds3`, `Buds2 Pro`, `Buds2`, `Buds Pro`, `Buds FE`, `Buds Live`, `Buds+`) on Ubuntu 24.04+ (GNOME 45-48).* - [**GNOME Extensions ->**](https://extensions.gnome.org/extension/11611/samsung-galaxy-buds-quick-settings-switcher/) | [**Case Study ->**](https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher)
+  *Universal **GNOME Quick Settings** extension, GTK4/Libadwaita setup GUI & Bash CLI Bluetooth multipoint switcher published on the official **GNOME Extensions Store** for all Samsung Galaxy Buds (`Buds3 Pro`, `Buds3`, `Buds2 Pro`, `Buds2`, `Buds Pro`, `Buds FE`, `Buds Live`, `Buds+`) on Ubuntu 24.04+ (GNOME 45-48).* - [**GNOME Extensions ->**](https://extensions.gnome.org/extension/11611/samsung-galaxy-buds-quick-settings-switcher/) | [**Case Study ->**](https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher)
   - Connects Classic `BR/EDR` profiles (`A2DP Sink`, `AVRCP`, `HFP`) over BlueZ D-Bus, displays live battery `%` in Quick Settings, and switches `A2DP` (Music) <-> `HFP` (Call + Mic) via PipeWire (`wpctl`).
   - **Seamless Laptop Lid-Close Auto-Handoff (`v1.3.0`)**: Pre-sleep `login1` `handle-lid-switch` intercept disconnects BlueZ ACL and triggers the MacroDroid webhook before Wi-Fi sleeps (even across idle lock screens), paired with a **GTK4 / Libadwaita Settings & Android Setup GUI** (`prefs.js` / `buds-settings`).
 
 - 📹 [**NVR Command Center (`nvr-command-center`)**](https://github.com/pulkitmundra/nvr-command-center)
   <a href="https://github.com/pulkitmundra/nvr-command-center"><img src="https://img.shields.io/github/stars/pulkitmundra/nvr-command-center?style=flat&color=10B981&label=Stars&cacheSeconds=3600" alt="Stars" /></a>
   <a href="https://snapcraft.io/nvr-command-center"><img src="https://img.shields.io/github/v/release/pulkitmundra/nvr-command-center?style=flat&logo=snapcraft&logoColor=white&label=Snap_Store&color=82BEA0&cacheSeconds=3600" alt="Snap Store Release" /></a>
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects/nvr-command-center"><img src="https://img.shields.io/badge/Case%20Study-Portfolio-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study" /></a>
+  <a href="https://pulkitmundra.com/projects/nvr-command-center"><img src="https://img.shields.io/badge/Case%20Study-Portfolio-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study" /></a>
   <img src="https://img.shields.io/badge/Python%20Prototype-AI--Ported%20Binary-3776AB?style=flat&logo=python&logoColor=white" alt="Python Prototype AI-Ported Binary" />
   <img src="https://img.shields.io/badge/Cloud%20P2P%20%2B%20RTSP-Zero--Lag-007808?style=flat&logo=ffmpeg&logoColor=white" alt="Cloud P2P + RTSP" /><br>
-  *Ultra-low-latency GPU-accelerated **12+ camera NVR surveillance command center** (`~70 MB` RAM for 12 concurrent streams), prototyped in **Python/Tkinter/OpenCV** and ported via **AI-assisted engineering** into a compiled OpenGL binary with built-in **Cloud P2P remote tunneling**.* - [**Snap Store ->**](https://snapcraft.io/nvr-command-center) | [**Case Study ->**](https://pulkit-mundra-portfolio.vercel.app/projects/nvr-command-center) | [**64 KB Pipe Deep Dive ->**](https://pulkit-mundra-portfolio.vercel.app/engineering/python-to-rust-12-camera-nvr-linux-pipe-trap)
+  *Ultra-low-latency GPU-accelerated **12+ camera NVR surveillance command center** (`~70 MB` RAM for 12 concurrent streams), prototyped in **Python/Tkinter/OpenCV** and ported via **AI-assisted engineering** into a compiled OpenGL binary with built-in **Cloud P2P remote tunneling**.* - [**Snap Store ->**](https://snapcraft.io/nvr-command-center) | [**Case Study ->**](https://pulkitmundra.com/projects/nvr-command-center) | [**64 KB Pipe Deep Dive ->**](https://pulkitmundra.com/engineering/python-to-rust-12-camera-nvr-linux-pipe-trap)
   - **Instant `< 0.9s` Parallel Startup & `< 80ms` Live Sync**: Spawns 12+ parallel OS worker threads with zero-probe FFmpeg demuxing (`-fpsprobesize 0`) and Linux kernel pipe `ioctl(FIONREAD)` burst draining (`F_SETPIPE_SZ`) to eliminate multi-second TCP socket lag and inter-camera drift.
   - **Cloud P2P Tunneling, Obsidian Studio UI & Smart Area Box Zoom (`v2.2.0`)**: Built-in Dahua/CP Plus/Amcrest Cloud P2P (`easy4ipcloud.com`) authenticated PTCP tunnel (`AES-256-OFB` + `PBKDF2-HMAC-SHA256`) that auto-switches away from home Wi-Fi, `0.0%` CPU OpenGL `e-PTZ` Area Box Zoom (`1x-8x`) + native Wayland touchpad pinch, interactive radar minimap, and `s`/`sss` & `h`/`hhh` stream quality chords.
 
@@ -147,25 +147,25 @@ $ whoami
 - 💳 **Senior Software Developer @ [Arcgate](https://www.arcgate.com/) - [Sila Money](https://www.silamoney.com/) & Fintech Platforms (2021 - 2024)**<br>
   - Managed a 5-engineer fintech SDK & API team delivering **30+ banking, digital wallet, KYC/KYB, and ACH payment APIs** ([**Sila Money**](https://www.silamoney.com/), Plaid, Dwolla, First American), hands-on authoring and publishing the official Python SDK ([**sila-sdk-python**](https://github.com/Sila-Money/sila-sdk-python) / [**`silasdk` on PyPI**](https://pypi.org/project/silasdk/)) while leading cross-language SDK parity across Java, PHP, JS, and .NET.
 
-➡️ [**View full experience & case studies on my Portfolio...**](https://pulkit-mundra-portfolio.vercel.app/#experience)
+➡️ [**View full experience & case studies on my Portfolio...**](https://pulkitmundra.com/#experience)
 </details>
 
 <details open>
 <summary><b>📊 Engineering Highlights & Impact</b></summary><br>
 
 <p align="center">
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects/agentic-mcp-service-simulations"><img src="https://img.shields.io/badge/Agentic_AI-75%2B_Stateful_Tool_Simulations-7C3AED?style=for-the-badge" alt="75+ Stateful Tool Simulations" /></a>&nbsp;
-  <a href="https://pulkit-mundra-portfolio.vercel.app/engineering/ergonomic-mcp-schemas-80-percent-payload-reduction"><img src="https://img.shields.io/badge/Tool_Ergonomics-60%E2%86%9218_Specs_%7C_--80%25_Payloads_%7C_~99%25_Parity-0EA5E9?style=for-the-badge" alt="60 to 18 Tool Specs, -80% Payloads, ~99% Solvability Parity" /></a>&nbsp;
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects"><img src="https://img.shields.io/badge/Linux_Store_Apps-3_Published_(Snap_%26_GNOME_Extensions)-10B981?style=for-the-badge" alt="3 Published Linux Store Apps on Snap Store and GNOME Extensions" /></a>&nbsp;
-  <a href="https://pulkit-mundra-portfolio.vercel.app"><img src="https://img.shields.io/badge/Experience-6%2B_Years_Production_Python_%26_Distributed_Systems-3776AB?style=for-the-badge" alt="6+ Years Production Python and Distributed Systems" /></a>
+  <a href="https://pulkitmundra.com/projects/agentic-mcp-service-simulations"><img src="https://img.shields.io/badge/Agentic_AI-75%2B_Stateful_Tool_Simulations-7C3AED?style=for-the-badge" alt="75+ Stateful Tool Simulations" /></a>&nbsp;
+  <a href="https://pulkitmundra.com/engineering/ergonomic-mcp-schemas-80-percent-payload-reduction"><img src="https://img.shields.io/badge/Tool_Ergonomics-60%E2%86%9218_Specs_%7C_--80%25_Payloads_%7C_~99%25_Parity-0EA5E9?style=for-the-badge" alt="60 to 18 Tool Specs, -80% Payloads, ~99% Solvability Parity" /></a>&nbsp;
+  <a href="https://pulkitmundra.com/projects"><img src="https://img.shields.io/badge/Linux_Store_Apps-3_Published_(Snap_%26_GNOME_Extensions)-10B981?style=for-the-badge" alt="3 Published Linux Store Apps on Snap Store and GNOME Extensions" /></a>&nbsp;
+  <a href="https://pulkitmundra.com"><img src="https://img.shields.io/badge/Experience-6%2B_Years_Production_Python_%26_Distributed_Systems-3776AB?style=for-the-badge" alt="6+ Years Production Python and Distributed Systems" /></a>
 </p>
 
 | Metric | Production & Open-Source Impact |
 | :--- | :--- |
-| **`75+` Stateful Tool Simulations** | Digital-twin tool-use & MCP environments (`Python`, `Pydantic v2`, `SQLModel/SQLite`) built for frontier LLM evaluation & training ([**Case Study ->**](https://pulkit-mundra-portfolio.vercel.app/projects/agentic-mcp-service-simulations)) |
-| **`60->18` Specs / `-80%` Payloads** | Consolidated `@tool_spec` overlays & FD schema stripping cutting schema tokens by `~50-82%`, multi-turn tokens by `~32%`, and preserving `~99%` solvability parity ([**Deep Dive ->**](https://pulkit-mundra-portfolio.vercel.app/engineering/ergonomic-mcp-schemas-80-percent-payload-reduction)) |
-| **`3` Published Linux Store Apps** | Shipped on **Snap Store** ([`crunchyroll-ubuntu-desktop`](https://pulkit-mundra-portfolio.vercel.app/projects/crunchyroll-ubuntu-desktop), [`nvr-command-center`](https://pulkit-mundra-portfolio.vercel.app/projects/nvr-command-center)) & **GNOME Extensions** ([`galaxy-buds-ubuntu`](https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher)) - plus [**Linux Pipe ->**](https://pulkit-mundra-portfolio.vercel.app/engineering/python-to-rust-12-camera-nvr-linux-pipe-trap) & [**Wayland ARGB ->**](https://pulkit-mundra-portfolio.vercel.app/engineering/wayland-fullscreen-black-curtain-translucent-linux-player) writeups |
-| **`6+` Years Production Python & Distributed Systems** | `30+` regulated fintech banking/ACH APIs ([**Sila Money Case Study**](https://pulkit-mundra-portfolio.vercel.app/projects/fintech-apis-and-ach), [`silasdk`](https://pypi.org/project/silasdk/)), AI home-care operations ([**CareBravo Case Study**](https://pulkit-mundra-portfolio.vercel.app/projects/home-care-agency-software)), & enterprise `Django`/`Flask`/`FastAPI` + `PostgreSQL`/`AWS` backends |
+| **`75+` Stateful Tool Simulations** | Digital-twin tool-use & MCP environments (`Python`, `Pydantic v2`, `SQLModel/SQLite`) built for frontier LLM evaluation & training ([**Case Study ->**](https://pulkitmundra.com/projects/agentic-mcp-service-simulations)) |
+| **`60->18` Specs / `-80%` Payloads** | Consolidated `@tool_spec` overlays & FD schema stripping cutting schema tokens by `~50-82%`, multi-turn tokens by `~32%`, and preserving `~99%` solvability parity ([**Deep Dive ->**](https://pulkitmundra.com/engineering/ergonomic-mcp-schemas-80-percent-payload-reduction)) |
+| **`3` Published Linux Store Apps** | Shipped on **Snap Store** ([`crunchyroll-ubuntu-desktop`](https://pulkitmundra.com/projects/crunchyroll-ubuntu-desktop), [`nvr-command-center`](https://pulkitmundra.com/projects/nvr-command-center)) & **GNOME Extensions** ([`galaxy-buds-ubuntu`](https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher)) - plus [**Linux Pipe ->**](https://pulkitmundra.com/engineering/python-to-rust-12-camera-nvr-linux-pipe-trap) & [**Wayland ARGB ->**](https://pulkitmundra.com/engineering/wayland-fullscreen-black-curtain-translucent-linux-player) writeups |
+| **`6+` Years Production Python & Distributed Systems** | `30+` regulated fintech banking/ACH APIs ([**Sila Money Case Study**](https://pulkitmundra.com/projects/fintech-apis-and-ach), [`silasdk`](https://pypi.org/project/silasdk/)), AI home-care operations ([**CareBravo Case Study**](https://pulkitmundra.com/projects/home-care-agency-software)), & enterprise `Django`/`Flask`/`FastAPI` + `PostgreSQL`/`AWS` backends |
 
 </details>
 
@@ -183,12 +183,12 @@ Role:          Senior Software Developer (SDE-3)
 Tagline:       Shipping reliable AI automations and fintech backends
 Core Stack:    Python (Django, Flask, FastAPI, Pydantic v2, GraphQL), Agentic AI (LLMs, RAG, MCP Servers, Google ADK), Linux Systems (FFmpeg/RTSP, Wayland, BlueZ, PipeWire, Snapcraft), PostgreSQL, SQLite, MongoDB, Redis, AWS
 Location:      Udaipur, India (Remote / Client-facing)
-Portfolio:     https://pulkit-mundra-portfolio.vercel.app
+Portfolio:     https://pulkitmundra.com
 ```
 
 ## `$ cat /etc/contact.conf`
 
-<a href="https://pulkit-mundra-portfolio.vercel.app">
+<a href="https://pulkitmundra.com">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/pulkit-mundra/">
@@ -221,7 +221,7 @@ Senior Backend & AI Engineer. Building scalable systems, agentic tools, and open
   <a href="mailto:pmundra8@gmail.com">
     <img alt="Email Pulkit Mundra" src="https://raw.githubusercontent.com/pulkitmundra/pulkitmundra/main/assets/mail.gif" align="left" />
   </a>
-  Want to collaborate on <b>Agentic AI, Backend/Fintech Systems, or Open-Source</b>? -> <a href="https://pulkit-mundra-portfolio.vercel.app/#contact"><b>Get in Touch</b></a><br>
+  Want to collaborate on <b>Agentic AI, Backend/Fintech Systems, or Open-Source</b>? -> <a href="https://pulkitmundra.com/#contact"><b>Get in Touch</b></a><br>
   <b>Show some ❤️ by starring the repositories below or <a href="https://buymeacoffee.com/pulkitmundra">buying me a coffee ☕</a>!</b>
 </p>
 <br clear="both" />
