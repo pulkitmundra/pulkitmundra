@@ -99,7 +99,7 @@ $ whoami
 ---
 
 <details open>
-<summary><b>🚀 Open-Source Linux & Desktop Tools</b></summary><br>
+<summary><b>🚀 Open-Source Linux & Developer Tools</b></summary><br>
 
 - 🎬 [**Crunchyroll Ubuntu Desktop - Mouse, Trackpad & Smart Auto-PiP Edition (`crunchyroll-ubuntu-desktop`)**](https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop)
   <a href="https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop"><img src="https://img.shields.io/github/stars/pulkitmundra/crunchyroll-ubuntu-desktop?style=flat&color=F47521&label=Stars&cacheSeconds=3600" alt="Stars" /></a>
@@ -130,7 +130,15 @@ $ whoami
   <img src="https://img.shields.io/badge/Cloud%20P2P%20%2B%20RTSP-Zero--Lag-007808?style=flat&logo=ffmpeg&logoColor=white" alt="Cloud P2P + RTSP" /><br>
   *Ultra-low-latency GPU-accelerated **12+ camera NVR surveillance command center** (`~70 MB` RAM for 12 concurrent streams), prototyped in **Python/Tkinter/OpenCV** and ported via **AI-assisted engineering** into a compiled OpenGL binary with built-in **Cloud P2P remote tunneling**.* - [**Snap Store ->**](https://snapcraft.io/nvr-command-center) | [**Case Study ->**](https://pulkitmundra.com/projects/nvr-command-center) | [**64 KB Pipe Deep Dive ->**](https://pulkitmundra.com/engineering/python-to-rust-12-camera-nvr-linux-pipe-trap)
   - **Instant `< 0.9s` Parallel Startup & `< 80ms` Live Sync**: Spawns 12+ parallel OS worker threads with zero-probe FFmpeg demuxing (`-fpsprobesize 0`) and Linux kernel pipe `ioctl(FIONREAD)` burst draining (`F_SETPIPE_SZ`) to eliminate multi-second TCP socket lag and inter-camera drift.
-  - **AI Playback Timeline, Smart Skip & Dual-Port Cloud P2P (`v3.0.2`)**: Multi-scale `24h -> 2m` magnetic AI event timeline (`Human`, `Vehicle`, `Intrusion/Alarm`, `Motion`), `Smart Skip` (`8x` Fast-Glide / Instant Event Jump), `-4x..16x` trick-play + `,`/`.` single-frame step (`memfd_create`) & lossless `.MP4` clip export, Dual-Port Cloud P2P (`RTSP :554` + `HTTP :80` over Dahua Easy4IP / Dolynk & CP Plus InstaOn), and `0.0%` CPU OpenGL `e-PTZ` Area Box Zoom (`1x-8x`) with native Wayland pinch.
+  - **AI Playback Timeline, Smart Skip, Custom Grids & Dual-Port Cloud P2P (`v3.1.0`)**: Multi-scale `24h -> 2m` magnetic AI event timeline (`Human`, `Vehicle`, `Intrusion/Alarm`, `Motion`), `Smart Skip` (`8x` Fast-Glide / Instant Event Jump), `-4x..16x` trick-play + `,`/`.` single-frame step (`memfd_create`) & lossless `.MP4` clip export, 14 grid layout presets + custom grid editor with hidden-cam `background_eco` throttling, Dahua MP4 -> RTSP playback fallback, Dual-Port Cloud P2P (`RTSP :554` + `HTTP :80` over Dahua Easy4IP / Dolynk & CP Plus InstaOn), and `0.0%` CPU OpenGL `e-PTZ` Area Box Zoom (`1x-8x`) with native Wayland pinch.
+
+- 🤖 [**Byte Companion - Physics-Driven Interactive SVG Mascot (`byte-companion`)**](https://github.com/pulkitmundra/byte-companion)
+  <a href="https://github.com/pulkitmundra/byte-companion"><img src="https://img.shields.io/github/stars/pulkitmundra/byte-companion?style=flat&color=6366F1&label=Stars&cacheSeconds=3600" alt="Stars" /></a>
+  <a href="https://www.npmjs.com/package/byte-companion"><img src="https://img.shields.io/npm/v/byte-companion?style=flat&logo=npm&logoColor=white&label=npm&color=CB3837&cacheSeconds=3600" alt="npm Version" /></a>
+  <a href="https://github.com/pulkitmundra/byte-companion/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat" alt="MIT License" /></a>
+  <a href="https://pulkitmundra.com/projects/byte-companion"><img src="https://img.shields.io/badge/Live%20Demo-Portfolio-6366F1?style=flat" alt="Live Demo" /></a><br>
+  *MIT-licensed, framework-agnostic React & Next.js SVG mascot component with ledge-climbing physics, drag-and-fling bounces, Web Audio SFX, guided tours, CSP-safe scoped CSS (`byte-companion/styles.css`), and 4-layer `data-byte-say` / `contexts` personalization.* - [**npm ->**](https://www.npmjs.com/package/byte-companion) | [**Live Demo ->**](https://pulkitmundra.com/projects/byte-companion)
+  - **Zero Next.js / Tailwind Lock-In (`v1.0.0`)**: Works with React 18/19, Next.js App Router, Vite, Remix, and Astro with static CSS variables (`--bc-*`), light/dark support, `prefers-reduced-motion` handling, and optional `Ask` popover & guided tour HUD.
 
 </details>
 
