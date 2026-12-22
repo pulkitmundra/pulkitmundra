@@ -21,14 +21,14 @@
       <p><strong>Senior Software Developer (SDE-3)</strong> with <strong>6+ years in Python</strong>, building reliable APIs, SDKs, Agentic AI systems, and Linux desktop tools.</p>
       <p>Currently at <strong>Turing</strong> (Frontier AI Lab engagements), previously led AI automation at <strong>CareBravo</strong> and fintech SDKs/APIs for <strong>Sila Money</strong>.</p>
       <p>
-        <a href="mailto:pmundra8@gmail.com">pmundra8@gmail.com</a> |
+        <a href="mailto:pmundra8@gmail.com">Email</a> |
         <a href="https://www.linkedin.com/in/pulkit-mundra/">LinkedIn</a> |
         <a href="https://wa.me/918769774277">WhatsApp</a> |
         <a href="https://pulkitmundra.com/#lab">Interactive&nbsp;Lab</a>
       </p>
     </td>
-    <td width="160" align="center">
-      <img src="https://raw.githubusercontent.com/pulkitmundra/pulkitmundra/main/assets/dev-coding.gif" width="140" alt="Developer Coding" />
+    <td width="112" align="center">
+      <img src="https://raw.githubusercontent.com/pulkitmundra/pulkitmundra/main/assets/dev-coding.gif" width="100" alt="Developer Coding" />
     </td>
   </tr>
 </table>
